@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Missão Resgate</title>
+
+  <link rel="icon" href="Imagens/icone.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <a href="#inicio">
+      <img src="Imagens/icone.png" alt="Ícone do jogo" class="icon">
+    </a>
+
+    <input type="checkbox" id="menu-check">
+
+    <label for="menu-check" class="menu-sanduiche">
+      ☰
+    </label>
+
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#historia">História</a></li>
+        <li><a href="#persona">Persona</a></li>
+        <li><a href="#avaliacao">Avaliação</a></li>
+        <li><a href="#jogar" class="btn">Jogar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h2>Sobre o desenvolvimento</h2>
+
+      <div class="content">
+        <img src="Imagens/cena.png" alt="Cena do jogo">
+
+        <p>
+          O jogo é uma plataforma 2D em pixel art, sua dinâmica central é uma missão com foco em progressão lateral, coleta obrigatória de item e superação de obstáculos.
+          Sua função principal é avançar pelo cenário, evitar ameaças, coletar o item necessário e alcançar o objetivo da fase.
+          <br><br>
+          A experiência combina elementos de exploração, sobrevivência e resgate, usando mecânicas simples de movimento, colisão, inimigos e interação com objetos.
+          O jogo foi desenvolvido com base na teoria estudada no módulo de Lógica e Desenvolvimento Low Code, a tétrade elementar dos jogos, que equilibra estética, mecânica, história e tecnologia. 
+          Também foi construído para atender aos critérios de responsividade e o "menu sanduiche", utlizando como referência o aparelho mobile iphone SE. 
+        </p>
+      </div>
+    </section>
+
+    <section id="persona">
+      <h2>Persona</h2>
+
+      <div class="content">
+        <p>
+          A persona ideal para este jogo é um jogador jovem, interessado em jogos de ação.
+          Ele valoriza experiências simples de entender, mas com objetivos claros, como avançar pelo cenário, superar obstáculos, evitar inimigos e cumprir uma missão.
+          <br><br>
+          A proposta atende bem jogadores que buscam partidas rápidas, desafios objetivos e uma sensação de progresso durante a fase.
+          Com base nessa persona, o jogo foi pensado para ser acessível, com controles simples, mecânicas diretas e uma missão fácil de compreender: explorar o cenário, coletar o item necessário e alcançar o objetivo final.
+        </p>
+
+        <img src="Imagens/1.png" alt="Imagem da persona do jogador">
+      </div>
+    </section>
+
+    <section id="historia">
+      <img src="Imagens/background.png" alt="Floresta do jogo">
+
+      <h2>História</h2>
+
+      <div class="content">
+        <p>
+          <strong>1. A missão</strong><br><br>
+          Durante uma operação em uma floresta isolada, um avião de caça cai após uma falha inesperada.
+          O piloto sobrevive, mas está ferido e precisa de ajuda antes do anoitecer.
+          O jogador assume o papel de um soldado de resgate enviado para chegar até o local da queda.
+        </p>
+
+        <p>
+          <strong>2. O desafio</strong><br><br>
+          O caminho até o piloto não é livre.
+          A floresta possui obstáculos, inimigos e áreas perigosas que exigem atenção do jogador.
+          Para avançar, é necessário correr, pular, evitar ameaças e continuar seguindo em direção ao avião caído.
+        </p>
+
+        <p>
+          <strong>3. A regra principal</strong><br><br>
+          Antes de salvar o piloto, o jogador precisa coletar obrigatoriamente o kit de resgate.
+          Sem esse item, a missão não pode ser concluída.
+          O objetivo final é chegar até o piloto com o kit antes do anoitecer, garantindo que o resgate seja realizado a tempo.
+        </p>
+      </div>
+    </section>
+
+    <section id="jogar">
+      <h2>Pronto para jogar?</h2>
+
+      <iframe 
+        src="construct/index.html"
+        width="800"
+        height="400"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+    </section>
+
+    <section id="avaliacao">
+      <h2>Avaliação do Jogo</h2>
+
+      <form>
+        <div class="campo">
+          <p>Você gostou da proposta do jogo?</p>
+
+          <label>
+            <input type="radio" name="proposta" value="Sim" required>
+            Sim
+          </label>
+
+          <label>
+            <input type="radio" name="proposta" value="Não" required>
+            Não
+          </label>
+        </div>
+
+        <div class="campo">
+          <p>A jogabilidade ficou clara?</p>
+
+          <label>
+            <input type="radio" name="jogabilidade" value="Sim" required>
+            Sim
+          </label>
+
+          <label>
+            <input type="radio" name="jogabilidade" value="Não" required>
+            Não
+          </label>
+        </div>
+
+        <div class="campo">
+          <label for="sugestao">Deixe uma sugestão:</label>
+
+          <textarea 
+            id="sugestao" 
+            name="sugestao" 
+            rows="5" 
+            placeholder="Escreva sua sugestão para melhorar o jogo..."
+            required></textarea>
+        </div>
+
+        <button type="submit">Enviar avaliação</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Missão Resgate. Projeto Primeiro Semestre.</p>
+  </footer>
+
+  <script>
+    // Pega o formulário que está dentro da seção com id "avaliacao"
+    const formulario = document.querySelector("#avaliacao form");
+
+    // Adiciona um evento para quando o formulário for enviado
+    formulario.addEventListener("submit", function(event) {
+      // Impede que a página recarregue ao enviar o formulário
+      event.preventDefault();
+
+      // Pega a resposta marcada na pergunta sobre a proposta do jogo
+      const proposta = document.querySelector('input[name="proposta"]:checked').value;
+
+      // Pega a resposta marcada na pergunta sobre a jogabilidade
+      const jogabilidade = document.querySelector('input[name="jogabilidade"]:checked').value;
+
+      // Pega o texto digitado no campo de sugestão
+      const sugestao = document.querySelector("#sugestao").value;
+
+      // Mostra todas as respostas em uma caixa de alerta
+      alert(
+        "Avaliação enviada!\n\n" +
+        "Gostou da proposta do jogo?\n" + proposta + "\n\n" +
+        "A jogabilidade ficou clara?\n" + jogabilidade + "\n\n" +
+        "Sugestão: " + sugestao
+      );
+    });
+  </script>
+</body>
+</html>

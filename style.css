@@ -1,0 +1,341 @@
+/* RESET GERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+body {
+    font-family: monospace;
+    background-color: #111;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+header {
+    width: 100%;
+    background-color: #1b1b1b;
+    border-bottom: 2px solid #333;
+    position: fixed;
+    display: flex;
+
+    /* FIXA NO TOPO E SOBREPOSTO */
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+#menu-check {
+    display: none;
+}
+
+.menu-sanduiche {
+    display: none;
+}
+
+/* ÍCONE DO HEADER */
+.icon {
+    width: 9%;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+/* MENU */
+nav ul {
+    width: 100%;
+    list-style: none;
+    display: flex;
+    margin-top: 25px;
+}
+
+nav a {
+    margin: 40px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #f5f5f5;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffb347;
+}
+
+/* BOTÃO DO MENU */
+.btn {
+    padding: 10px;
+    background-color: #ffb347;
+    color: #111;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+nav .btn:hover {
+    color: #ffffff;
+}
+
+/* SEÇÕES GERAIS */
+section {
+    margin-bottom: 50px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 10px;
+    padding-top: 50px;
+    color: #ffb347;
+}
+
+section p {
+    font-size: 15px;
+    color: #ddd;
+}
+
+/* CONTEÚDO PADRÃO */
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* SEÇÃO INÍCIO */
+#inicio {
+    padding: 100px 30px 0px 30px;
+}
+
+#inicio img {
+    border-radius: 20px;
+    width: 40%;
+    margin-right: 40px;
+}
+
+#inicio p {
+    max-width: 50%;
+    text-align: justify;
+}
+
+/* SEÇÃO PERSONA */
+#persona {
+    padding: 0px 30px 50px 30px;
+}
+
+#persona p {
+    max-width: 50%;
+    text-align: justify;
+    margin-right: 150px;
+}
+
+#persona img {
+    max-width: 50%;
+    max-height: 250px;
+    margin-right: 100px;
+    padding: 30px 60px 30px 60px;
+    border: 2px solid #333;
+    border-radius: 20px;
+}
+
+/* SEÇÃO HISTÓRIA */
+#historia p {
+    margin: 0px 50px 0px 50px;
+    padding: 30px;
+    width: 300px;
+    height: 350px;
+    text-align: justify;
+    border: 2px solid #333;
+    border-radius: 20px;
+}
+
+#historia img {
+    width: 100%;
+    height: 600px;
+    position: absolute;
+    opacity: 20%;
+}
+
+/* JOGO */
+iframe {
+    margin-left: 250px;
+    margin-top: 20px;
+}
+
+/* SEÇÃO AVALIAÇÃO */
+#avaliacao {
+    padding: 80px 40px;
+    background-color: #111;
+    color: #f5f5f5;
+}
+
+#avaliacao h2 {
+    text-align: center;
+    color: #ffb347;
+    margin-bottom: 30px;
+}
+
+#avaliacao form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #1b1b1b;
+    border: 2px solid #333;
+    border-radius: 12px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    padding: 12px;
+    resize: vertical;
+    border-radius: 8px;
+    border: 2px solid #333;
+}
+
+button {
+    padding: 12px 24px;
+    background-color: #ffb347;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 24px;
+    background-color: #1b1b1b;
+    color: #aaa;
+}
+
+/* RESPONSIVO PARA MOBILE */
+@media (max-width: 768px) {
+
+    /* HEADER NO MOBILE */
+    header {
+        position: static;
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .icon {
+        width: 80px;
+        margin: 10px;
+        margin-top: 20px;
+    }
+
+    .menu-sanduiche {
+        display: block;
+        color: #f5f5f5;
+        font-size: 35px;
+        margin-left: auto;
+        margin-right: 25px;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+    }
+
+    #menu-check:checked ~ nav {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 10px;
+        display: block;
+    }
+
+    /* SEÇÕES NO MOBILE */
+    section h2 {
+        font-size: 28px;
+    }
+
+    .content {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    /* INÍCIO NO MOBILE */
+    #inicio {
+        padding: 30px 20px 0px 20px;
+    }
+
+    #inicio img {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    #inicio p {
+        max-width: 100%;
+    }
+
+    /* PERSONA NO MOBILE */
+    #persona {
+        padding: 0px 20px 50px 20px;
+    }
+
+    #persona p {
+        max-width: 100%;
+        margin-right: 0;
+    }
+
+    #persona img {
+        max-width: 100%;
+        margin-right: 0;
+        margin-top: 40px;
+    }
+
+    /* HISTÓRIA NO MOBILE */
+    #historia .content {
+        flex-direction: column;
+    }
+
+    #historia p {
+        width: 100%;
+        height: auto;
+        margin: 20px 0px 20px 0px;
+    }
+
+    #historia img {
+        height: 100%;
+    }
+
+    /* JOGO NO MOBILE */
+    iframe {
+        width: 100%;
+        height: 300px;
+        margin-left: 0;
+    }
+
+    /* AVALIAÇÃO NO MOBILE */
+    #avaliacao {
+        padding: 50px 20px;
+    }
+
+    #avaliacao form {
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
